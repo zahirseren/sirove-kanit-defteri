@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIROVE Evidence Ledger — AI Act decision records for EU teams</title>
+<meta name="description" content="Open-source SDK that signs, timestamps and risk-classifies every AI decision/action, with human-approval records. Free risk classifier included.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#14213d;background:#f7f8fa;line-height:1.55}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:2.2rem;line-height:1.15;margin:.2em 0} h2{margin-top:2em}
+.hero{background:#fff;border:1px solid #e3e7ee;border-radius:16px;padding:28px}
+.cta{display:inline-block;background:#14213d;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
+code,pre{background:#eef1f6;border-radius:8px} pre{padding:16px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e3e7ee;border-radius:12px;padding:18px}
+small,.muted{color:#5a6577} .price{font-size:1.8rem;font-weight:700}
+</style></head><body><main>
+<section class="hero">
+<p class="muted">Open source · Owner: Zahir Seren · Revenue so far: €0 · No guarantees</p>
+<h1>Every AI decision, signed and provable.</h1>
+<p>SIROVE Evidence Ledger is a small Python SDK for EU teams using AI: each decision or agent action is <strong>hash-chained, timestamped, risk-classified</strong>, and — for high-risk use — recorded only with a named <strong>human approval</strong>. Prohibited-class entries are refused. Export the ledger and verify it independently, any time.</p>
+<p><a class="cta" href="https://github.com/zahirseren/sirove-kanit-defteri">Get the open-source SDK on GitHub</a></p>
+<pre>from kanit import KanitDefteri
+d = KanitDefteri(anahtar=b"secret")
+d.kaydet("agent-1", "tender search", "minimal")
+d.kaydet("agent-2", "CV screening", "yuksek", insan_onayi="Zahir Seren")
+print(d.rapor())</pre>
+</section>
+
+<h2>Free risk classifier</h2>
+<p>Not sure which AI Act risk class your use case falls into? The repo includes a free command-line classifier for a first estimate:</p>
+<pre>python3 cli.py siniflandir "hiring CV screening"</pre>
+<p class="muted">Estimate only — not legal advice. Confirm your classification with qualified counsel before relying on it.</p>
+
+<h2>Why teams use an evidence ledger</h2>
+<div class="grid">
+<div class="card"><h3>Audit-ready records</h3><p>Who/what acted, when, at which risk class, and who approved it — in one verifiable chain instead of scattered logs.</p></div>
+<div class="card"><h3>Agent trust log</h3><p>Agent identity, action, risk and approval in the same ledger, so autonomous actions stay accountable.</p></div>
+<div class="card"><h3>Tamper-evident</h3><p>Hash chain plus optional HMAC signing; any later edit breaks verification.</p></div>
+<div class="card"><h3>Self-service</h3><p>Drop-in Python, 12 passing tests, export/import for your own storage. No account needed to start.</p></div>
+</div>
+
+<h2>Pricing (planned)</h2>
+<div class="grid">
+<div class="card"><h3>Open Source</h3><p class="price">€0</p><p>SDK, free risk classifier, self-hosted ledger. Start today from GitHub.</p></div>
+<div class="card"><h3>Team — planned</h3><p class="price">€500<span class="muted">/company/month</span></p><p>Hosted ledger, audit reports, support. <em>Assumption/plan only: not yet on sale, no paying customers yet (€0 collected). Billing opens only through a lawful invoicing route.</em></p></div>
+</div>
+<p class="muted">Scale arithmetic shown to the owner as an assumption, not a promise: €500 × 2,000 companies = €1,000,000/month gross if that adoption ever happens. Kill criterion: if 50 paying companies and €5,000 MRR are not reached within 90 days of launch, scaling stops.</p>
+
+<h2>Türkçe özet</h2>
+<p>SIROVE Kanıt Defteri, AB'de AI kullanan şirketler için açık kaynak bir SDK'dır: her AI kararı/ajan eylemi imzalanır (hash zinciri), zaman damgası alır, risk sınıfına ayrılır; yüksek riskte insan onayı olmadan kayıt yapılmaz, yasak sınıf reddedilir. Ücretsiz risk sınıflandırıcı repoda: <code>python3 cli.py siniflandir "..."</code> (tahmindir, hukuki danışmanlık değildir). Planlanan ücretli paket varsayımdır: 500€/şirket/ay; şu an satış yok, tahsilat 0€, garanti yok. Sahip: Zahir Seren. Repo: <a href="https://github.com/zahirseren/sirove-kanit-defteri">https://github.com/zahirseren/sirove-kanit-defteri</a></p>
+</main></body></html>
