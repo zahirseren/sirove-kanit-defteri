@@ -5,16 +5,16 @@
 <style>
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#14213d;background:#f7f8fa;line-height:1.55}
 main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
-h1{font-size:2.2rem;line-height:1.15;margin:.2em 0} h2{margin-top:2em}
+h1{font-size:2.2rem;line-height:1.15;margin:.2em 0}h2{margin-top:2em}
 .hero{background:#fff;border:1px solid #e3e7ee;border-radius:16px;padding:28px}
 .cta{display:inline-block;background:#14213d;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600}
-code,pre{background:#eef1f6;border-radius:8px} pre{padding:16px;overflow:auto}
+code,pre{background:#eef1f6;border-radius:8px}pre{padding:16px;overflow:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .card{background:#fff;border:1px solid #e3e7ee;border-radius:12px;padding:18px}
-small,.muted{color:#5a6577} .price{font-size:1.8rem;font-weight:700}
+small,.muted{color:#5a6577}.price{font-size:1.8rem;font-weight:700}
 </style></head><body><main>
 <section class="hero">
-<p class="muted">Open source · Owner: Zahir Seren · Revenue so far: €0 · No guarantees</p>
+<p class="muted">Open source · by Zahir Seren</p>
 <h1>Every AI decision, signed and provable.</h1>
 <p>SIROVE Evidence Ledger is a small Python SDK for EU teams using AI: each decision or agent action is <strong>hash-chained, timestamped, risk-classified</strong>, and — for high-risk use — recorded only with a named <strong>human approval</strong>. Prohibited-class entries are refused. Export the ledger and verify it independently, any time.</p>
 <p><a class="cta" href="https://github.com/zahirseren/sirove-kanit-defteri">Get the open-source SDK on GitHub</a></p>
@@ -38,16 +38,22 @@ print(d.rapor())</pre>
 <div class="card"><h3>Self-service</h3><p>Drop-in Python, 12 passing tests, export/import for your own storage. No account needed to start.</p></div>
 </div>
 
-<h2>Pricing (planned)</h2>
-<div class="grid">
-<div class="card"><h3>Open Source</h3><p class="price">€0</p><p>SDK, free risk classifier, self-hosted ledger. Start today from GitHub.</p></div>
-<div class="card"><h3>Team — planned</h3><p class="price">€500<span class="muted">/company/month</span></p><p>Hosted ledger, audit reports, support. <em>Assumption/plan only: not yet on sale, no paying customers yet (€0 collected). Billing opens only through a lawful invoicing route.</em></p></div>
-</div>
-<p class="muted">Scale arithmetic shown to the owner as an assumption, not a promise: €500 × 2,000 companies = €1,000,000/month gross if that adoption ever happens. Kill criterion: if 50 paying companies and €5,000 MRR are not reached within 90 days of launch, scaling stops.</p>
+<h2>Evidence Pack — €100 one-time</h2>
+<div class="card"><h3>What you get</h3><p class="price">€100</p>
+<p>One-time payment — <strong>not a subscription</strong>. A concrete starter pack for one AI use case:</p>
+<ul>
+<li>Evidence ledger set up for your use case (hash-chained, timestamped records)</li>
+<li>Risk-classification record for that use case, with the classifier output documented</li>
+<li>Human-approval flow for high-risk entries, with named approvers</li>
+<li>Exportable, independently verifiable audit report</li>
+<li>Short walkthrough so your team can add records and verify the chain yourselves</li>
+</ul>
+<p><strong>Delivery:</strong> within 3 business days after you share your use-case details.</p>
+<p><strong>Refund:</strong> 14-day refund if the pack is not right for you — just ask.</p>
+<p><a class="cta" href="https://buy.polar.sh/polar_cl_FtjjNxHFTIYity7HuBfqJKMiwURgqdxPProJm44rtrb">Buy the Evidence Pack on Polar</a></p>
+<p class="muted">The SDK itself stays free and open source. The pack is setup help and a documented first ledger — not legal advice and not a compliance guarantee; confirm your AI Act classification with qualified counsel.</p></div>
 
 <h2>Türkçe özet</h2>
-<p>SIROVE Kanıt Defteri, AB'de AI kullanan şirketler için açık kaynak bir SDK'dır: her AI kararı/ajan eylemi imzalanır (hash zinciri), zaman damgası alır, risk sınıfına ayrılır; yüksek riskte insan onayı olmadan kayıt yapılmaz, yasak sınıf reddedilir. Ücretsiz risk sınıflandırıcı repoda: <code>python3 cli.py siniflandir "..."</code> (tahmindir, hukuki danışmanlık değildir). Planlanan ücretli paket varsayımdır: 500€/şirket/ay; şu an satış yok, tahsilat 0€, garanti yok. Sahip: Zahir Seren. Repo: <a href="https://github.com/zahirseren/sirove-kanit-defteri">https://github.com/zahirseren/sirove-kanit-defteri</a></p>
-
-<h2>Evidence Ledger pilot — €100 one-time</h2>
-<div class="card"><h3>Pilot</h3><p class="price">€100</p><p>One-time payment — <strong>not a subscription</strong>. Try the Evidence Ledger pilot with your own AI decision records: set up the hash-chained ledger, classify risk, and export a verifiable audit report.</p><p><a class="cta" href="https://buy.polar.sh/polar_cl_FtjjNxHFTIYity7HuBfqJKMiwURgqdxPProJm44rtrb">Buy the €100 pilot on Polar</a></p><p class="muted">Honest status: 0 customers so far, €0 revenue collected. No guarantees — this pilot does not guarantee compliance, audit outcomes or results. Not legal advice; confirm your AI Act classification with qualified counsel.</p></div>
+<p>SIROVE Kanıt Defteri, AB'de AI kullanan şirketler için açık kaynak bir SDK'dır: her AI kararı/ajan eylemi hash zinciriyle imzalanır, zaman damgalanır, risk sınıfına ayrılır; yüksek riskte isimli insan onayı olmadan kayıt alınmaz. Ücretsiz sınıflandırıcı: <code>python3 cli.py siniflandir "..."</code> (tahmindir, hukuki danışmanlık değildir). Evidence Pack: tek kullanım senaryosu için kurulum, risk kaydı, insan onayı akışı ve doğrulanabilir denetim raporu — 100€ tek seferlik, abonelik değil; 3 iş günü teslim, 14 gün iade.</p>
+<p><a href="https://github.com/zahirseren/sirove-kanit-defteri">https://github.com/zahirseren/sirove-kanit-defteri</a></p>
 </main></body></html>
