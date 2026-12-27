@@ -6,7 +6,7 @@ Calistir: python3 02_ise_alim_yuksek_risk.py
 import os
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from kanit import KanitDefteri, risk_siniflandir  # noqa: E402
 
 def main():
